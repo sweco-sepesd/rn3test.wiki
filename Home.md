@@ -2,8 +2,10 @@ Welcome to the rn3test wiki!
 
 # Summary
 
-[Overview](./overview.md)
-- [Sub Page](./overview/subpage.md)
+[Overview](overview)
+- [Sub Page](overview/subpage)
 - [Other sub](./overview/other_sub.md)
+
+
 
 # Advanced
